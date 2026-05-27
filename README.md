@@ -176,7 +176,7 @@ make dat2xfm
 
 ## 🎓 Academic Context
 
-This project was developed for the **GPU Computing** course at the University of Calabria. It demonstrates advanced CUDA optimization techniques including atomic-free algorithms, thread coarsening, and performance analysis using the Roofline model.
+This project was developed for the **Massively Parallel Programming on GPUs** course at the University of Calabria. It demonstrates advanced CUDA optimization techniques including atomic-free algorithms, thread coarsening, and performance analysis using the Roofline model.
 
 ---
 
